@@ -1,7 +1,7 @@
 {
   "state": "KY",
   "electionYear": 2026,
-  "syncedAt": "2026-12-03T07:34:09.811Z",
+  "syncedAt": "2026-12-04T14:56:34.935Z",
   "candidates": [
     {
       "id": "fec-H6KY01110",
@@ -638,6 +638,38 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/H6KY05194/"
+        }
+      ],
+      "funding": null,
+      "syncedFrom": "fec-api"
+    },
+    {
+      "id": "fec-H6KY05202",
+      "fecId": "H6KY05202",
+      "name": "Mikel Wein",
+      "party": "Independent",
+      "state": "KY",
+      "office": "us-house",
+      "district": "5",
+      "incumbent": false,
+      "tier": "fec",
+      "ballotStatus": "filed",
+      "positions": {
+        "cost": null,
+        "health": null,
+        "housing": null,
+        "immigration": null,
+        "taxes": null,
+        "climate": null,
+        "education": null,
+        "safety": null,
+        "repro": null,
+        "democracy": null
+      },
+      "sources": [
+        {
+          "label": "FEC filing",
+          "url": "https://www.fec.gov/data/candidate/H6KY05202/"
         }
       ],
       "funding": null,

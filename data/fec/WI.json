@@ -1,7 +1,7 @@
 {
   "state": "WI",
   "electionYear": 2026,
-  "syncedAt": "2026-12-03T07:34:09.809Z",
+  "syncedAt": "2026-12-05T15:42:15.169Z",
   "candidates": [
     {
       "id": "fec-H6WI01267",
@@ -734,6 +734,38 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/H4WI06048/"
+        }
+      ],
+      "funding": null,
+      "syncedFrom": "fec-api"
+    },
+    {
+      "id": "fec-H6WI06274",
+      "fecId": "H6WI06274",
+      "name": "Matthew John Arndt",
+      "party": "Green",
+      "state": "WI",
+      "office": "us-house",
+      "district": "6",
+      "incumbent": false,
+      "tier": "fec",
+      "ballotStatus": "filed",
+      "positions": {
+        "cost": null,
+        "health": null,
+        "housing": null,
+        "immigration": null,
+        "taxes": null,
+        "climate": null,
+        "education": null,
+        "safety": null,
+        "repro": null,
+        "democracy": null
+      },
+      "sources": [
+        {
+          "label": "FEC filing",
+          "url": "https://www.fec.gov/data/candidate/H6WI06274/"
         }
       ],
       "funding": null,

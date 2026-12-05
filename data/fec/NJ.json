@@ -1,7 +1,7 @@
 {
   "state": "NJ",
   "electionYear": 2026,
-  "syncedAt": "2026-10-18T11:13:41.113Z",
+  "syncedAt": "2026-12-05T15:42:15.166Z",
   "candidates": [
     {
       "id": "fec-H2NJ01187",
@@ -2654,6 +2654,38 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/S6NJ00438/"
+        }
+      ],
+      "funding": null,
+      "syncedFrom": "fec-api"
+    },
+    {
+      "id": "fec-S0NJ00258",
+      "fecId": "S0NJ00258",
+      "name": "Veronica Fernandez",
+      "party": "Independent",
+      "state": "NJ",
+      "office": "us-senate",
+      "district": null,
+      "incumbent": false,
+      "tier": "fec",
+      "ballotStatus": "filed",
+      "positions": {
+        "cost": null,
+        "health": null,
+        "housing": null,
+        "immigration": null,
+        "taxes": null,
+        "climate": null,
+        "education": null,
+        "safety": null,
+        "repro": null,
+        "democracy": null
+      },
+      "sources": [
+        {
+          "label": "FEC filing",
+          "url": "https://www.fec.gov/data/candidate/S0NJ00258/"
         }
       ],
       "funding": null,

@@ -1,7 +1,7 @@
 {
   "state": "GA",
   "electionYear": 2026,
-  "syncedAt": "2026-12-09T21:10:41.195Z",
+  "syncedAt": "2026-12-11T23:38:08.745Z",
   "candidates": [
     {
       "id": "fec-H6GA01158",
@@ -900,38 +900,6 @@
       "syncedFrom": "fec-api"
     },
     {
-      "id": "fec-H6GA03170",
-      "fecId": "H6GA03170",
-      "name": "Uloma Ekpete Kama",
-      "party": "Republican",
-      "state": "GA",
-      "office": "us-house",
-      "district": "11",
-      "incumbent": false,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H6GA03170/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
       "id": "fec-H6GA11231",
       "fecId": "H6GA11231",
       "name": "Uloma Ekpete Kama",
@@ -958,6 +926,38 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/H6GA11231/"
+        }
+      ],
+      "funding": null,
+      "syncedFrom": "fec-api"
+    },
+    {
+      "id": "fec-H6GA03170",
+      "fecId": "H6GA03170",
+      "name": "Uloma Ekpete Kama",
+      "party": "Republican",
+      "state": "GA",
+      "office": "us-house",
+      "district": "11",
+      "incumbent": false,
+      "tier": "fec",
+      "ballotStatus": "filed",
+      "positions": {
+        "cost": null,
+        "health": null,
+        "housing": null,
+        "immigration": null,
+        "taxes": null,
+        "climate": null,
+        "education": null,
+        "safety": null,
+        "repro": null,
+        "democracy": null
+      },
+      "sources": [
+        {
+          "label": "FEC filing",
+          "url": "https://www.fec.gov/data/candidate/H6GA03170/"
         }
       ],
       "funding": null,
@@ -2334,38 +2334,6 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/H2GA02031/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H6GA23012",
-      "fecId": "H6GA23012",
-      "name": "Raven Harrison",
-      "party": "Republican",
-      "state": "GA",
-      "office": "us-house",
-      "district": "23",
-      "incumbent": false,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H6GA23012/"
         }
       ],
       "funding": null,

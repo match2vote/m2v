@@ -1,7 +1,7 @@
 {
   "state": "FL",
   "electionYear": 2026,
-  "syncedAt": "2026-12-22T14:11:40.250Z",
+  "syncedAt": "2026-12-24T13:58:44.373Z",
   "candidates": [
     {
       "id": "fec-H4FL01213",
@@ -4606,6 +4606,38 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/H6FL23188/"
+        }
+      ],
+      "funding": null,
+      "syncedFrom": "fec-api"
+    },
+    {
+      "id": "fec-H2FL24037",
+      "fecId": "H2FL24037",
+      "name": "Christine Alexandria Sanon-Jules",
+      "party": "Democrat",
+      "state": "FL",
+      "office": "us-house",
+      "district": "26",
+      "incumbent": false,
+      "tier": "fec",
+      "ballotStatus": "filed",
+      "positions": {
+        "cost": null,
+        "health": null,
+        "housing": null,
+        "immigration": null,
+        "taxes": null,
+        "climate": null,
+        "education": null,
+        "safety": null,
+        "repro": null,
+        "democracy": null
+      },
+      "sources": [
+        {
+          "label": "FEC filing",
+          "url": "https://www.fec.gov/data/candidate/H2FL24037/"
         }
       ],
       "funding": null,

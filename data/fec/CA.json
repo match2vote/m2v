@@ -1,7 +1,7 @@
 {
   "state": "CA",
   "electionYear": 2026,
-  "syncedAt": "2026-11-12T15:20:39.052Z",
+  "syncedAt": "2026-12-25T13:56:15.503Z",
   "candidates": [
     {
       "id": "fec-H6CA01251",
@@ -2558,6 +2558,38 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/H2CA36439/"
+        }
+      ],
+      "funding": null,
+      "syncedFrom": "fec-api"
+    },
+    {
+      "id": "fec-H6CA25227",
+      "fecId": "H6CA25227",
+      "name": "Ronald R Huffman",
+      "party": "GOP",
+      "state": "CA",
+      "office": "us-house",
+      "district": "25",
+      "incumbent": false,
+      "tier": "fec",
+      "ballotStatus": "filed",
+      "positions": {
+        "cost": null,
+        "health": null,
+        "housing": null,
+        "immigration": null,
+        "taxes": null,
+        "climate": null,
+        "education": null,
+        "safety": null,
+        "repro": null,
+        "democracy": null
+      },
+      "sources": [
+        {
+          "label": "FEC filing",
+          "url": "https://www.fec.gov/data/candidate/H6CA25227/"
         }
       ],
       "funding": null,

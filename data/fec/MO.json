@@ -1,7 +1,7 @@
 {
   "state": "MO",
   "electionYear": 2026,
-  "syncedAt": "2026-09-15T11:49:10.561Z",
+  "syncedAt": "2027-01-02T13:49:36.842Z",
   "candidates": [
     {
       "id": "fec-H8MO01143",
@@ -36,70 +36,6 @@
       "syncedFrom": "fec-api"
     },
     {
-      "id": "fec-H4MO01134",
-      "fecId": "H4MO01134",
-      "name": "Wesley Bell",
-      "party": "Democrat",
-      "state": "MO",
-      "office": "us-house",
-      "district": "1",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H4MO01134/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H2MO02102",
-      "fecId": "H2MO02102",
-      "name": "Ann L. Wagner",
-      "party": "Republican",
-      "state": "MO",
-      "office": "us-house",
-      "district": "2",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H2MO02102/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
       "id": "fec-H4MO02090",
       "fecId": "H4MO02090",
       "name": "Charles David Summers",
@@ -126,38 +62,6 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/H4MO02090/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H6MO02343",
-      "fecId": "H6MO02343",
-      "name": "Frederick Paul Wellman",
-      "party": "Democrat",
-      "state": "MO",
-      "office": "us-house",
-      "district": "2",
-      "incumbent": false,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H6MO02343/"
         }
       ],
       "funding": null,
@@ -356,38 +260,6 @@
       "syncedFrom": "fec-api"
     },
     {
-      "id": "fec-H4MO03221",
-      "fecId": "H4MO03221",
-      "name": "Robert For Jr. Onder",
-      "party": "Republican",
-      "state": "MO",
-      "office": "us-house",
-      "district": "3",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H4MO03221/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
       "id": "fec-H8MO09146",
       "fecId": "H8MO09146",
       "name": "Robert Frank Onder Jr",
@@ -414,38 +286,6 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/H8MO09146/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H6MO03416",
-      "fecId": "H6MO03416",
-      "name": "Tommy Holstein",
-      "party": "Democrat",
-      "state": "MO",
-      "office": "us-house",
-      "district": "3",
-      "incumbent": false,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H6MO03416/"
         }
       ],
       "funding": null,
@@ -574,38 +414,6 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/H6MO05254/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H2MO04207",
-      "fecId": "H2MO04207",
-      "name": "Mark Alford",
-      "party": "Republican",
-      "state": "MO",
-      "office": "us-house",
-      "district": "4",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H2MO04207/"
         }
       ],
       "funding": null,
@@ -1060,70 +868,6 @@
       "syncedFrom": "fec-api"
     },
     {
-      "id": "fec-H6MO06344",
-      "fecId": "H6MO06344",
-      "name": "Scot Pondelick",
-      "party": "Democrat",
-      "state": "MO",
-      "office": "us-house",
-      "district": "6",
-      "incumbent": false,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H6MO06344/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H2MO07143",
-      "fecId": "H2MO07143",
-      "name": "Eric Burlison",
-      "party": "Republican",
-      "state": "MO",
-      "office": "us-house",
-      "district": "7",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H2MO07143/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
       "id": "fec-H6MO07318",
       "fecId": "H6MO07318",
       "name": "Grayson Hunt",
@@ -1150,38 +894,6 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/H6MO07318/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H4MO07156",
-      "fecId": "H4MO07156",
-      "name": "Missi Hesketh",
-      "party": "Democrat",
-      "state": "MO",
-      "office": "us-house",
-      "district": "7",
-      "incumbent": false,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H4MO07156/"
         }
       ],
       "funding": null,
@@ -1278,38 +990,6 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/H6MO08217/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H4MO08162",
-      "fecId": "H4MO08162",
-      "name": "Jason T Smith",
-      "party": "Republican",
-      "state": "MO",
-      "office": "us-house",
-      "district": "8",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H4MO08162/"
         }
       ],
       "funding": null,

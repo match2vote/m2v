@@ -1,7 +1,7 @@
 {
   "state": "MS",
   "electionYear": 2026,
-  "syncedAt": "2026-12-31T14:38:47.448Z",
+  "syncedAt": "2027-01-02T13:49:36.844Z",
   "candidates": [
     {
       "id": "fec-H6MS01313",
@@ -388,38 +388,6 @@
       "syncedFrom": "fec-api"
     },
     {
-      "id": "fec-H2MS04258",
-      "fecId": "H2MS04258",
-      "name": "Walter Michael Ezell",
-      "party": "Republican",
-      "state": "MS",
-      "office": "us-house",
-      "district": "4",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H2MS04258/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
       "id": "fec-S8MS00261",
       "fecId": "S8MS00261",
       "name": "Cindy Hyde-Smith",
@@ -446,38 +414,6 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/S8MS00261/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-S6MS00158",
-      "fecId": "S6MS00158",
-      "name": "Priscilla Williams Till",
-      "party": "Democrat",
-      "state": "MS",
-      "office": "us-senate",
-      "district": null,
-      "incumbent": false,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/S6MS00158/"
         }
       ],
       "funding": null,
@@ -516,6 +452,38 @@
       "syncedFrom": "fec-api"
     },
     {
+      "id": "fec-S6MS00158",
+      "fecId": "S6MS00158",
+      "name": "Priscilla Williams Till",
+      "party": "Democrat",
+      "state": "MS",
+      "office": "us-senate",
+      "district": null,
+      "incumbent": false,
+      "tier": "fec",
+      "ballotStatus": "filed",
+      "positions": {
+        "cost": null,
+        "health": null,
+        "housing": null,
+        "immigration": null,
+        "taxes": null,
+        "climate": null,
+        "education": null,
+        "safety": null,
+        "repro": null,
+        "democracy": null
+      },
+      "sources": [
+        {
+          "label": "FEC filing",
+          "url": "https://www.fec.gov/data/candidate/S6MS00158/"
+        }
+      ],
+      "funding": null,
+      "syncedFrom": "fec-api"
+    },
+    {
       "id": "fec-S6MS00109",
       "fecId": "S6MS00109",
       "name": "Sarah Anne Adlakha",
@@ -542,38 +510,6 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/S6MS00109/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-S6MS00133",
-      "fecId": "S6MS00133",
-      "name": "Scott Colom",
-      "party": "Democrat",
-      "state": "MS",
-      "office": "us-senate",
-      "district": null,
-      "incumbent": false,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/S6MS00133/"
         }
       ],
       "funding": null,

@@ -1,40 +1,8 @@
 {
   "state": "UT",
   "electionYear": 2026,
-  "syncedAt": "2026-11-02T16:03:47.447Z",
+  "syncedAt": "2027-01-02T13:49:36.844Z",
   "candidates": [
-    {
-      "id": "fec-H8UT04053",
-      "fecId": "H8UT04053",
-      "name": "Ben McAdams",
-      "party": "Democrat",
-      "state": "UT",
-      "office": "us-house",
-      "district": "1",
-      "incumbent": false,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H8UT04053/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
     {
       "id": "fec-H6UT01194",
       "fecId": "H6UT01194",
@@ -260,38 +228,6 @@
       "syncedFrom": "fec-api"
     },
     {
-      "id": "fec-H0UT01205",
-      "fecId": "H0UT01205",
-      "name": "Blake Moore",
-      "party": "Republican",
-      "state": "UT",
-      "office": "us-house",
-      "district": "2",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H0UT01205/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
       "id": "fec-H6UT02259",
       "fecId": "H6UT02259",
       "name": "Carlton E Bowen",
@@ -414,38 +350,6 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/H6UT02523/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H6UT01160",
-      "fecId": "H6UT01160",
-      "name": "Peter Crosby",
-      "party": "Democrat",
-      "state": "UT",
-      "office": "us-house",
-      "district": "2",
-      "incumbent": false,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H6UT01160/"
         }
       ],
       "funding": null,
@@ -766,70 +670,6 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/H0UT04076/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H6UT02424",
-      "fecId": "H6UT02424",
-      "name": "Jonny Larsen",
-      "party": "Democrat",
-      "state": "UT",
-      "office": "us-house",
-      "district": "4",
-      "incumbent": false,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H6UT02424/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H4UT03260",
-      "fecId": "H4UT03260",
-      "name": "Mike Kennedy",
-      "party": "Republican",
-      "state": "UT",
-      "office": "us-house",
-      "district": "4",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H4UT03260/"
         }
       ],
       "funding": null,

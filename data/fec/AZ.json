@@ -1,40 +1,8 @@
 {
   "state": "AZ",
   "electionYear": 2026,
-  "syncedAt": "2026-10-18T11:13:41.119Z",
+  "syncedAt": "2027-01-02T13:49:36.834Z",
   "candidates": [
-    {
-      "id": "fec-H4AZ01194",
-      "fecId": "H4AZ01194",
-      "name": "Amish Shah",
-      "party": "Democrat",
-      "state": "AZ",
-      "office": "us-house",
-      "district": "1",
-      "incumbent": false,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H4AZ01194/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
     {
       "id": "fec-H6AZ01413",
       "fecId": "H6AZ01413",
@@ -548,38 +516,6 @@
       "syncedFrom": "fec-api"
     },
     {
-      "id": "fec-H4AZ03109",
-      "fecId": "H4AZ03109",
-      "name": "Yassamin Ansari",
-      "party": "Democrat",
-      "state": "AZ",
-      "office": "us-house",
-      "district": "3",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H4AZ03109/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
       "id": "fec-H6AZ05174",
       "fecId": "H6AZ05174",
       "name": "Alex Nicolas Stovall",
@@ -606,70 +542,6 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/H6AZ05174/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H8AZ09040",
-      "fecId": "H8AZ09040",
-      "name": "Greg Stanton",
-      "party": "Democrat",
-      "state": "AZ",
-      "office": "us-house",
-      "district": "4",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H8AZ09040/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H6AZ04227",
-      "fecId": "H6AZ04227",
-      "name": "Jerone Davison",
-      "party": "Republican",
-      "state": "AZ",
-      "office": "us-house",
-      "district": "4",
-      "incumbent": false,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H6AZ04227/"
         }
       ],
       "funding": null,
@@ -894,38 +766,6 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/H6AZ05182/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H6AZ05240",
-      "fecId": "H6AZ05240",
-      "name": "Elizabeth Lee",
-      "party": "Democrat",
-      "state": "AZ",
-      "office": "us-house",
-      "district": "5",
-      "incumbent": false,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H6AZ05240/"
         }
       ],
       "funding": null,
@@ -1188,38 +1028,6 @@
       "syncedFrom": "fec-api"
     },
     {
-      "id": "fec-H6AZ07121",
-      "fecId": "H6AZ07121",
-      "name": "Adelita Grijalva",
-      "party": "Democrat",
-      "state": "AZ",
-      "office": "us-house",
-      "district": "7",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H6AZ07121/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
       "id": "fec-H4AZ07134",
       "fecId": "H4AZ07134",
       "name": "Daniel Butierez",
@@ -1246,38 +1054,6 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/H4AZ07134/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H4AZ08108",
-      "fecId": "H4AZ08108",
-      "name": "Abraham Hamadeh",
-      "party": "Republican",
-      "state": "AZ",
-      "office": "us-house",
-      "district": "8",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H4AZ08108/"
         }
       ],
       "funding": null,

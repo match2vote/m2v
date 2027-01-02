@@ -1,40 +1,8 @@
 {
   "state": "TN",
   "electionYear": 2026,
-  "syncedAt": "2026-11-19T15:49:32.628Z",
+  "syncedAt": "2027-01-02T13:49:36.836Z",
   "candidates": [
-    {
-      "id": "fec-H0TN01118",
-      "fecId": "H0TN01118",
-      "name": "Diana Harshbarger",
-      "party": "Republican",
-      "state": "TN",
-      "office": "us-house",
-      "district": "1",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H0TN01118/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
     {
       "id": "fec-H6TN01537",
       "fecId": "H6TN01537",
@@ -62,38 +30,6 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/H6TN01537/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H6TN02170",
-      "fecId": "H6TN02170",
-      "name": "Michaela Barnett",
-      "party": "Democrat",
-      "state": "TN",
-      "office": "us-house",
-      "district": "2",
-      "incumbent": false,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H6TN02170/"
         }
       ],
       "funding": null,
@@ -158,38 +94,6 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/H6TN03228/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H0TN03254",
-      "fecId": "H0TN03254",
-      "name": "Charles J Fleischmann",
-      "party": "Republican",
-      "state": "TN",
-      "office": "us-house",
-      "district": "3",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H0TN03254/"
         }
       ],
       "funding": null,
@@ -484,38 +388,6 @@
       "syncedFrom": "fec-api"
     },
     {
-      "id": "fec-H6TN05405",
-      "fecId": "H6TN05405",
-      "name": "Charlie Hatcher",
-      "party": "Republican",
-      "state": "TN",
-      "office": "us-house",
-      "district": "5",
-      "incumbent": false,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H6TN05405/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
       "id": "fec-H6TN05397",
       "fecId": "H6TN05397",
       "name": "Chaz Molder",
@@ -708,38 +580,6 @@
       "syncedFrom": "fec-api"
     },
     {
-      "id": "fec-H6TN06213",
-      "fecId": "H6TN06213",
-      "name": "Johnny Garrett",
-      "party": "Republican",
-      "state": "TN",
-      "office": "us-house",
-      "district": "6",
-      "incumbent": false,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H6TN06213/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
       "id": "fec-H6TN06262",
       "fecId": "H6TN06262",
       "name": "Jon Henry",
@@ -798,38 +638,6 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/H6TN06239/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H6TN06171",
-      "fecId": "H6TN06171",
-      "name": "Mike Croley",
-      "party": "Democrat",
-      "state": "TN",
-      "office": "us-house",
-      "district": "6",
-      "incumbent": false,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H6TN06171/"
         }
       ],
       "funding": null,
@@ -996,38 +804,6 @@
       "syncedFrom": "fec-api"
     },
     {
-      "id": "fec-H6TN07161",
-      "fecId": "H6TN07161",
-      "name": "Matthew Robert Van Epps",
-      "party": "Republican",
-      "state": "TN",
-      "office": "us-house",
-      "district": "7",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H6TN07161/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
       "id": "fec-H6TN07344",
       "fecId": "H6TN07344",
       "name": "Saletta Holloway",
@@ -1086,38 +862,6 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/H6TN07229/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H2TN07103",
-      "fecId": "H2TN07103",
-      "name": "David Kustoff",
-      "party": "Republican",
-      "state": "TN",
-      "office": "us-house",
-      "district": "8",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H2TN07103/"
         }
       ],
       "funding": null,
@@ -1470,38 +1214,6 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/H6TN09472/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-S0TN00169",
-      "fecId": "S0TN00169",
-      "name": "Bill Hagerty",
-      "party": "Republican",
-      "state": "TN",
-      "office": "us-senate",
-      "district": null,
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/S0TN00169/"
         }
       ],
       "funding": null,

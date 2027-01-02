@@ -1,40 +1,8 @@
 {
   "state": "ME",
   "electionYear": 2026,
-  "syncedAt": "2026-10-18T11:13:41.130Z",
+  "syncedAt": "2027-01-02T13:49:36.842Z",
   "candidates": [
-    {
-      "id": "fec-H8ME01120",
-      "fecId": "H8ME01120",
-      "name": "Chellie M Pingree",
-      "party": "Democrat",
-      "state": "ME",
-      "office": "us-house",
-      "district": "1",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H8ME01120/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
     {
       "id": "fec-H6ME01272",
       "fecId": "H6ME01272",
@@ -318,38 +286,6 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/H6ME02205/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H6ME02148",
-      "fecId": "H6ME02148",
-      "name": "Paul Lepage",
-      "party": "Republican",
-      "state": "ME",
-      "office": "us-house",
-      "district": "2",
-      "incumbent": false,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H6ME02148/"
         }
       ],
       "funding": null,
@@ -862,38 +798,6 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/S6ME00159/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-S6ME00464",
-      "fecId": "S6ME00464",
-      "name": "Troy Dale Jackson",
-      "party": "Democrat",
-      "state": "ME",
-      "office": "us-senate",
-      "district": null,
-      "incumbent": false,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/S6ME00464/"
         }
       ],
       "funding": null,

@@ -1,7 +1,7 @@
 {
   "state": "OR",
   "electionYear": 2026,
-  "syncedAt": "2026-11-26T16:58:32.720Z",
+  "syncedAt": "2027-01-02T13:49:36.826Z",
   "candidates": [
     {
       "id": "fec-H6OR01308",
@@ -324,70 +324,6 @@
       "syncedFrom": "fec-api"
     },
     {
-      "id": "fec-H6OR03189",
-      "fecId": "H6OR03189",
-      "name": "Jessica Salas",
-      "party": "None",
-      "state": "OR",
-      "office": "us-house",
-      "district": "3",
-      "incumbent": false,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H6OR03189/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H4OR03192",
-      "fecId": "H4OR03192",
-      "name": "Maxine Dexter",
-      "party": "Democrat",
-      "state": "OR",
-      "office": "us-house",
-      "district": "3",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H4OR03192/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
       "id": "fec-H6OR04245",
       "fecId": "H6OR04245",
       "name": "Melissa Bird",
@@ -452,70 +388,6 @@
       "syncedFrom": "fec-api"
     },
     {
-      "id": "fec-H2OR04095",
-      "fecId": "H2OR04095",
-      "name": "Valerie Hoyle",
-      "party": "Democrat",
-      "state": "OR",
-      "office": "us-house",
-      "district": "4",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H2OR04095/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H4OR05304",
-      "fecId": "H4OR05304",
-      "name": "Janelle Bynum",
-      "party": "Democrat",
-      "state": "OR",
-      "office": "us-house",
-      "district": "5",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H4OR05304/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
       "id": "fec-H6OR05234",
       "fecId": "H6OR05234",
       "name": "Jonathan Lockwood",
@@ -574,38 +446,6 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/H6OR05242/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H2OR06066",
-      "fecId": "H2OR06066",
-      "name": "Andrea Salinas",
-      "party": "Democrat",
-      "state": "OR",
-      "office": "us-house",
-      "district": "6",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H2OR06066/"
         }
       ],
       "funding": null,
@@ -734,38 +574,6 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/S6OR05218/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-S8OR00207",
-      "fecId": "S8OR00207",
-      "name": "Jeffrey Alan Merkley",
-      "party": "Democrat",
-      "state": "OR",
-      "office": "us-senate",
-      "district": null,
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/S8OR00207/"
         }
       ],
       "funding": null,

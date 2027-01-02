@@ -1,40 +1,8 @@
 {
   "state": "WY",
   "electionYear": 2026,
-  "syncedAt": "2026-07-19T10:59:58.765Z",
+  "syncedAt": "2027-01-02T13:49:36.842Z",
   "candidates": [
-    {
-      "id": "fec-H6WY00217",
-      "fecId": "H6WY00217",
-      "name": "Chuck Gray",
-      "party": "Republican",
-      "state": "WY",
-      "office": "us-house",
-      "district": "at-large",
-      "incumbent": false,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H6WY00217/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
     {
       "id": "fec-H6WY00233",
       "fecId": "H6WY00233",
@@ -350,38 +318,6 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/S0WY00137/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-S6WY00209",
-      "fecId": "S6WY00209",
-      "name": "Harriet Hageman",
-      "party": "Republican",
-      "state": "WY",
-      "office": "us-senate",
-      "district": null,
-      "incumbent": false,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/S6WY00209/"
         }
       ],
       "funding": null,

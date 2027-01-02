@@ -1,40 +1,8 @@
 {
   "state": "NY",
   "electionYear": 2026,
-  "syncedAt": "2026-12-30T14:27:01.963Z",
+  "syncedAt": "2027-01-02T13:49:36.835Z",
   "candidates": [
-    {
-      "id": "fec-H6NY01225",
-      "fecId": "H6NY01225",
-      "name": "Celina Wilson",
-      "party": "Republican",
-      "state": "NY",
-      "office": "us-house",
-      "district": "1",
-      "incumbent": false,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H6NY01225/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
     {
       "id": "fec-H6NY01217",
       "fecId": "H6NY01217",
@@ -62,6 +30,38 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/H6NY01217/"
+        }
+      ],
+      "funding": null,
+      "syncedFrom": "fec-api"
+    },
+    {
+      "id": "fec-H6NY01225",
+      "fecId": "H6NY01225",
+      "name": "Celina Wilson",
+      "party": "Republican",
+      "state": "NY",
+      "office": "us-house",
+      "district": "1",
+      "incumbent": false,
+      "tier": "fec",
+      "ballotStatus": "filed",
+      "positions": {
+        "cost": null,
+        "health": null,
+        "housing": null,
+        "immigration": null,
+        "taxes": null,
+        "climate": null,
+        "education": null,
+        "safety": null,
+        "repro": null,
+        "democracy": null
+      },
+      "sources": [
+        {
+          "label": "FEC filing",
+          "url": "https://www.fec.gov/data/candidate/H6NY01225/"
         }
       ],
       "funding": null,
@@ -132,70 +132,6 @@
       "syncedFrom": "fec-api"
     },
     {
-      "id": "fec-H2NY01190",
-      "fecId": "H2NY01190",
-      "name": "Lalota Nick",
-      "party": "Republican",
-      "state": "NY",
-      "office": "us-house",
-      "district": "1",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H2NY01190/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H6NY01134",
-      "fecId": "H6NY01134",
-      "name": "Lukas Ventouras",
-      "party": "Democrat",
-      "state": "NY",
-      "office": "us-house",
-      "district": "1",
-      "incumbent": false,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H6NY01134/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
       "id": "fec-H2NY10134",
       "fecId": "H2NY10134",
       "name": "Benine Hamdan",
@@ -222,38 +158,6 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/H2NY10134/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H6NY10176",
-      "fecId": "H6NY10176",
-      "name": "Brad Lander",
-      "party": "Democrat",
-      "state": "NY",
-      "office": "us-house",
-      "district": "10",
-      "incumbent": false,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H6NY10176/"
         }
       ],
       "funding": null,
@@ -350,38 +254,6 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/H6NY11265/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H0NY11078",
-      "fecId": "H0NY11078",
-      "name": "Nicole Malliotakis",
-      "party": "Republican",
-      "state": "NY",
-      "office": "us-house",
-      "district": "11",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H0NY11078/"
         }
       ],
       "funding": null,
@@ -1092,38 +964,6 @@
       "syncedFrom": "fec-api"
     },
     {
-      "id": "fec-H6NY13279",
-      "fecId": "H6NY13279",
-      "name": "Darializa Avila Chevalier",
-      "party": "Democrat",
-      "state": "NY",
-      "office": "us-house",
-      "district": "13",
-      "incumbent": false,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H6NY13279/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
       "id": "fec-H6NY13238",
       "fecId": "H6NY13238",
       "name": "Jaliel Amador",
@@ -1182,38 +1022,6 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/H6NY13253/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H8NY15148",
-      "fecId": "H8NY15148",
-      "name": "Alexandria Ocasio-Cortez",
-      "party": "Democrat",
-      "state": "NY",
-      "office": "us-house",
-      "district": "14",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H8NY15148/"
         }
       ],
       "funding": null,
@@ -1438,38 +1246,6 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/H6NY15175/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H4NY15147",
-      "fecId": "H4NY15147",
-      "name": "Jose David Vega",
-      "party": "Democrat",
-      "state": "NY",
-      "office": "us-house",
-      "district": "15",
-      "incumbent": false,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H4NY15147/"
         }
       ],
       "funding": null,
@@ -1886,70 +1662,6 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/H6NY18252/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H8NY19223",
-      "fecId": "H8NY19223",
-      "name": "Patrick Ryan",
-      "party": "Democrat",
-      "state": "NY",
-      "office": "us-house",
-      "district": "18",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H8NY19223/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H8NY22177",
-      "fecId": "H8NY22177",
-      "name": "Josh Riley",
-      "party": "Democrat",
-      "state": "NY",
-      "office": "us-house",
-      "district": "19",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H8NY22177/"
         }
       ],
       "funding": null,
@@ -2468,38 +2180,6 @@
       "syncedFrom": "fec-api"
     },
     {
-      "id": "fec-H4NY22085",
-      "fecId": "H4NY22085",
-      "name": "John W Mannion",
-      "party": "Democrat",
-      "state": "NY",
-      "office": "us-house",
-      "district": "22",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H4NY22085/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
       "id": "fec-H6NY22213",
       "fecId": "H6NY22213",
       "name": "Kailee Buller",
@@ -2660,38 +2340,6 @@
       "syncedFrom": "fec-api"
     },
     {
-      "id": "fec-H2NY23228",
-      "fecId": "H2NY23228",
-      "name": "Nick Langworthy",
-      "party": "Republican",
-      "state": "NY",
-      "office": "us-house",
-      "district": "23",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H2NY23228/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
       "id": "fec-H6NY23542",
       "fecId": "H6NY23542",
       "name": "Stephen Collins",
@@ -2750,38 +2398,6 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/H6NY24219/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H4NY22051",
-      "fecId": "H4NY22051",
-      "name": "Claudia Tenney",
-      "party": "Republican",
-      "state": "NY",
-      "office": "us-house",
-      "district": "24",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H4NY22051/"
         }
       ],
       "funding": null,
@@ -2878,38 +2494,6 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/H6NY24250/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H8NY25105",
-      "fecId": "H8NY25105",
-      "name": "Joseph D Morelle",
-      "party": "Democrat",
-      "state": "NY",
-      "office": "us-house",
-      "district": "25",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H8NY25105/"
         }
       ],
       "funding": null,
@@ -3044,38 +2628,6 @@
       "syncedFrom": "fec-api"
     },
     {
-      "id": "fec-H4NY26078",
-      "fecId": "H4NY26078",
-      "name": "Timothy Kennedy",
-      "party": "Democrat",
-      "state": "NY",
-      "office": "us-house",
-      "district": "26",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H4NY26078/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
       "id": "fec-H6NY03320",
       "fecId": "H6NY03320",
       "name": "Danielle Welch",
@@ -3166,38 +2718,6 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/H0NY02267/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H6NY03247",
-      "fecId": "H6NY03247",
-      "name": "Thomas Suozzi",
-      "party": "Democrat",
-      "state": "NY",
-      "office": "us-house",
-      "district": "3",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H6NY03247/"
         }
       ],
       "funding": null,
@@ -3364,38 +2884,6 @@
       "syncedFrom": "fec-api"
     },
     {
-      "id": "fec-H2NY04244",
-      "fecId": "H2NY04244",
-      "name": "Laura Gillen",
-      "party": "Democrat",
-      "state": "NY",
-      "office": "us-house",
-      "district": "4",
-      "incumbent": false,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H2NY04244/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
       "id": "fec-H6NY04195",
       "fecId": "H6NY04195",
       "name": "Marvin Suber Williams",
@@ -3460,38 +2948,6 @@
       "syncedFrom": "fec-api"
     },
     {
-      "id": "fec-H8NY06048",
-      "fecId": "H8NY06048",
-      "name": "Gregory W. Meeks",
-      "party": "Democrat",
-      "state": "NY",
-      "office": "us-house",
-      "district": "5",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H8NY06048/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
       "id": "fec-H6NY06166",
       "fecId": "H6NY06166",
       "name": "Charles Park",
@@ -3524,38 +2980,6 @@
       "syncedFrom": "fec-api"
     },
     {
-      "id": "fec-H2NY06116",
-      "fecId": "H2NY06116",
-      "name": "Grace Meng",
-      "party": "Democrat",
-      "state": "NY",
-      "office": "us-house",
-      "district": "6",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H2NY06116/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
       "id": "fec-H6NY07164",
       "fecId": "H6NY07164",
       "name": "Antonio Reynoso",
@@ -3582,38 +3006,6 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/H6NY07164/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H6NY07214",
-      "fecId": "H6NY07214",
-      "name": "Claire Valdez",
-      "party": "Democrat",
-      "state": "NY",
-      "office": "us-house",
-      "district": "7",
-      "incumbent": false,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H6NY07214/"
         }
       ],
       "funding": null,
@@ -3812,38 +3204,6 @@
       "syncedFrom": "fec-api"
     },
     {
-      "id": "fec-H2NY10092",
-      "fecId": "H2NY10092",
-      "name": "Hakeem Jeffries",
-      "party": "Democrat",
-      "state": "NY",
-      "office": "us-house",
-      "district": "8",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H2NY10092/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
       "id": "fec-H6NY08139",
       "fecId": "H6NY08139",
       "name": "Vance Bostic",
@@ -3934,38 +3294,6 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/H6NY09152/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H4NY11138",
-      "fecId": "H4NY11138",
-      "name": "Yvette D Clarke",
-      "party": "Democrat",
-      "state": "NY",
-      "office": "us-house",
-      "district": "9",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H4NY11138/"
         }
       ],
       "funding": null,

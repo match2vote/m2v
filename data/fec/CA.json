@@ -1,7 +1,7 @@
 {
   "state": "CA",
   "electionYear": 2026,
-  "syncedAt": "2026-12-25T13:56:15.503Z",
+  "syncedAt": "2027-01-02T13:49:36.825Z",
   "candidates": [
     {
       "id": "fec-H6CA01251",
@@ -164,38 +164,6 @@
       "syncedFrom": "fec-api"
     },
     {
-      "id": "fec-H6CA01269",
-      "fecId": "H6CA01269",
-      "name": "Mike McGuire",
-      "party": "Democrat",
-      "state": "CA",
-      "office": "us-house",
-      "district": "1",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H6CA01269/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
       "id": "fec-H6CA10195",
       "fecId": "H6CA10195",
       "name": "Angela Griffiths",
@@ -286,38 +254,6 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/H4CA10109/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H0CA10073",
-      "fecId": "H0CA10073",
-      "name": "Mark Desaulnier",
-      "party": "Democrat",
-      "state": "CA",
-      "office": "us-house",
-      "district": "10",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H0CA10073/"
         }
       ],
       "funding": null,
@@ -420,38 +356,6 @@
       "syncedFrom": "fec-api"
     },
     {
-      "id": "fec-H6CA11318",
-      "fecId": "H6CA11318",
-      "name": "Marie Hurabiell",
-      "party": "Democrat",
-      "state": "CA",
-      "office": "us-house",
-      "district": "11",
-      "incumbent": false,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H6CA11318/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
       "id": "fec-H8CA05035",
       "fecId": "H8CA05035",
       "name": "Nancy Pelosi",
@@ -548,38 +452,6 @@
       "syncedFrom": "fec-api"
     },
     {
-      "id": "fec-H8CA11116",
-      "fecId": "H8CA11116",
-      "name": "Scott Wiener",
-      "party": "Democrat",
-      "state": "CA",
-      "office": "us-house",
-      "district": "11",
-      "incumbent": false,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H8CA11116/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
       "id": "fec-H6CA12209",
       "fecId": "H6CA12209",
       "name": "Jamie Joyce",
@@ -606,70 +478,6 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/H6CA12209/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H4CA12154",
-      "fecId": "H4CA12154",
-      "name": "Lateefah Simon",
-      "party": "Democrat",
-      "state": "CA",
-      "office": "us-house",
-      "district": "12",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H4CA12154/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H2CA13115",
-      "fecId": "H2CA13115",
-      "name": "Adam C. Gray",
-      "party": "Democrat",
-      "state": "CA",
-      "office": "us-house",
-      "district": "13",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H2CA13115/"
         }
       ],
       "funding": null,
@@ -798,38 +606,6 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/H6CA14130/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H0CA15213",
-      "fecId": "H0CA15213",
-      "name": "Aisha Wahab",
-      "party": "Democrat",
-      "state": "CA",
-      "office": "us-house",
-      "district": "14",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H0CA15213/"
         }
       ],
       "funding": null,
@@ -1124,70 +900,6 @@
       "syncedFrom": "fec-api"
     },
     {
-      "id": "fec-H2CA14162",
-      "fecId": "H2CA14162",
-      "name": "Kevin Mullin",
-      "party": "Democrat",
-      "state": "CA",
-      "office": "us-house",
-      "district": "15",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H2CA14162/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H6CA15186",
-      "fecId": "H6CA15186",
-      "name": "Mantosh Kumar",
-      "party": "Democrat",
-      "state": "CA",
-      "office": "us-house",
-      "district": "15",
-      "incumbent": false,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H6CA15186/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
       "id": "fec-H6CA16143",
       "fecId": "H6CA16143",
       "name": "Jotham Stein",
@@ -1214,38 +926,6 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/H6CA16143/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H4CA16197",
-      "fecId": "H4CA16197",
-      "name": "Sam T. Liccardo",
-      "party": "Democrat",
-      "state": "CA",
-      "office": "us-house",
-      "district": "16",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H4CA16197/"
         }
       ],
       "funding": null,
@@ -1310,70 +990,6 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/H6CA17224/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H0CA17193",
-      "fecId": "H0CA17193",
-      "name": "Ritesh Tandon",
-      "party": "Republican",
-      "state": "CA",
-      "office": "us-house",
-      "district": "17",
-      "incumbent": false,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H0CA17193/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H4CA12055",
-      "fecId": "H4CA12055",
-      "name": "Rohit Khanna",
-      "party": "Democrat",
-      "state": "CA",
-      "office": "us-house",
-      "district": "17",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H4CA12055/"
         }
       ],
       "funding": null,
@@ -1476,38 +1092,6 @@
       "syncedFrom": "fec-api"
     },
     {
-      "id": "fec-H4CA16049",
-      "fecId": "H4CA16049",
-      "name": "Zoe Lofgren",
-      "party": "Democrat",
-      "state": "CA",
-      "office": "us-house",
-      "district": "18",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H4CA16049/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
       "id": "fec-H6CA19170",
       "fecId": "H6CA19170",
       "name": "Ana Luz Acevedo-Cabrera",
@@ -1534,38 +1118,6 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/H6CA19170/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H6CA20152",
-      "fecId": "H6CA20152",
-      "name": "Jimmy Panetta",
-      "party": "Democrat",
-      "state": "CA",
-      "office": "us-house",
-      "district": "19",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H6CA20152/"
         }
       ],
       "funding": null,
@@ -1662,38 +1214,6 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/H6CA02291/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H2CA06259",
-      "fecId": "H2CA06259",
-      "name": "Jared Huffman",
-      "party": "Democrat",
-      "state": "CA",
-      "office": "us-house",
-      "district": "2",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H2CA06259/"
         }
       ],
       "funding": null,
@@ -1892,102 +1412,6 @@
       "syncedFrom": "fec-api"
     },
     {
-      "id": "fec-H6CA20228",
-      "fecId": "H6CA20228",
-      "name": "Sandra Van Scotter",
-      "party": "Democrat",
-      "state": "CA",
-      "office": "us-house",
-      "district": "20",
-      "incumbent": false,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H6CA20228/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H4CA20181",
-      "fecId": "H4CA20181",
-      "name": "Vince Fong",
-      "party": "Republican",
-      "state": "CA",
-      "office": "us-house",
-      "district": "20",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H4CA20181/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H4CA20082",
-      "fecId": "H4CA20082",
-      "name": "Jim Costa",
-      "party": "Democrat",
-      "state": "CA",
-      "office": "us-house",
-      "district": "21",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H4CA20082/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
       "id": "fec-H6CA13199",
       "fecId": "H6CA13199",
       "name": "Kyle Kirkland",
@@ -2116,38 +1540,6 @@
       "syncedFrom": "fec-api"
     },
     {
-      "id": "fec-H6CA22190",
-      "fecId": "H6CA22190",
-      "name": "Randy Villegas",
-      "party": "Democrat",
-      "state": "CA",
-      "office": "us-house",
-      "district": "22",
-      "incumbent": false,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H6CA22190/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
       "id": "fec-H2CA21233",
       "fecId": "H2CA21233",
       "name": "Rudy Salas",
@@ -2244,38 +1636,6 @@
       "syncedFrom": "fec-api"
     },
     {
-      "id": "fec-H0CA08135",
-      "fecId": "H0CA08135",
-      "name": "Jay Obernolte",
-      "party": "Republican",
-      "state": "CA",
-      "office": "us-house",
-      "district": "23",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H0CA08135/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
       "id": "fec-H6CA23289",
       "fecId": "H6CA23289",
       "name": "Karen Matthews",
@@ -2340,38 +1700,6 @@
       "syncedFrom": "fec-api"
     },
     {
-      "id": "fec-H6CA23230",
-      "fecId": "H6CA23230",
-      "name": "Tessa Lynn Hodge",
-      "party": "Democrat",
-      "state": "CA",
-      "office": "us-house",
-      "district": "23",
-      "incumbent": false,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H6CA23230/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
       "id": "fec-H6CA24345",
       "fecId": "H6CA24345",
       "name": "Robert Bob J Smith",
@@ -2398,38 +1726,6 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/H6CA24345/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H6CA24303",
-      "fecId": "H6CA24303",
-      "name": "Salud O. Carbajal",
-      "party": "Democrat",
-      "state": "CA",
-      "office": "us-house",
-      "district": "24",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H6CA24303/"
         }
       ],
       "funding": null,
@@ -2532,38 +1828,6 @@
       "syncedFrom": "fec-api"
     },
     {
-      "id": "fec-H2CA36439",
-      "fecId": "H2CA36439",
-      "name": "Raul Ruiz",
-      "party": "Democrat",
-      "state": "CA",
-      "office": "us-house",
-      "district": "25",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H2CA36439/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
       "id": "fec-H6CA25227",
       "fecId": "H6CA25227",
       "name": "Ronald R Huffman",
@@ -2622,38 +1886,6 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/H6CA26308/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H6CA26266",
-      "fecId": "H6CA26266",
-      "name": "Jacqui V Irwin",
-      "party": "Democrat",
-      "state": "CA",
-      "office": "us-house",
-      "district": "26",
-      "incumbent": false,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H6CA26266/"
         }
       ],
       "funding": null,
@@ -2820,38 +2052,6 @@
       "syncedFrom": "fec-api"
     },
     {
-      "id": "fec-H4CA27111",
-      "fecId": "H4CA27111",
-      "name": "George Whitesides",
-      "party": "Democrat",
-      "state": "CA",
-      "office": "us-house",
-      "district": "27",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H4CA27111/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
       "id": "fec-H6CA27306",
       "fecId": "H6CA27306",
       "name": "Jason Gibbs",
@@ -2884,38 +2084,6 @@
       "syncedFrom": "fec-api"
     },
     {
-      "id": "fec-H0CA32101",
-      "fecId": "H0CA32101",
-      "name": "Judy Chu",
-      "party": "Democrat",
-      "state": "CA",
-      "office": "us-house",
-      "district": "28",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H0CA32101/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
       "id": "fec-H8CA29100",
       "fecId": "H8CA29100",
       "name": "Angelica Maria Duenas",
@@ -2942,70 +2110,6 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/H8CA29100/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H4CA29141",
-      "fecId": "H4CA29141",
-      "name": "Luz Rivas",
-      "party": "Democrat",
-      "state": "CA",
-      "office": "us-house",
-      "district": "29",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H4CA29141/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H0CA03078",
-      "fecId": "H0CA03078",
-      "name": "Amerish Bera",
-      "party": "Democrat",
-      "state": "CA",
-      "office": "us-house",
-      "district": "3",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H0CA03078/"
         }
       ],
       "funding": null,
@@ -3300,38 +2404,6 @@
       "syncedFrom": "fec-api"
     },
     {
-      "id": "fec-H4CA30149",
-      "fecId": "H4CA30149",
-      "name": "Laura Friedman",
-      "party": "Democrat",
-      "state": "CA",
-      "office": "us-house",
-      "district": "30",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H4CA30149/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
       "id": "fec-H6CA30219",
       "fecId": "H6CA30219",
       "name": "Lester Herman",
@@ -3358,38 +2430,6 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/H6CA30219/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H4CA30131",
-      "fecId": "H4CA30131",
-      "name": "Nick Melvoin",
-      "party": "Democrat",
-      "state": "CA",
-      "office": "us-house",
-      "district": "30",
-      "incumbent": false,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H4CA30131/"
         }
       ],
       "funding": null,
@@ -3460,38 +2500,6 @@
       "syncedFrom": "fec-api"
     },
     {
-      "id": "fec-H8CA39174",
-      "fecId": "H8CA39174",
-      "name": "Gilbert Cisneros",
-      "party": "Democrat",
-      "state": "CA",
-      "office": "us-house",
-      "district": "31",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H8CA39174/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
       "id": "fec-H6CA32223",
       "fecId": "H6CA32223",
       "name": "Anna Wilding",
@@ -3518,38 +2526,6 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/H6CA32223/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H6CA24113",
-      "fecId": "H6CA24113",
-      "name": "Brad Sherman",
-      "party": "Democrat",
-      "state": "CA",
-      "office": "us-house",
-      "district": "32",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H6CA24113/"
         }
       ],
       "funding": null,
@@ -3876,70 +2852,6 @@
       "syncedFrom": "fec-api"
     },
     {
-      "id": "fec-H2CA31125",
-      "fecId": "H2CA31125",
-      "name": "Pete Aguilar",
-      "party": "Democrat",
-      "state": "CA",
-      "office": "us-house",
-      "district": "33",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H2CA31125/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H6CA34286",
-      "fecId": "H6CA34286",
-      "name": "Angela Gonzales-Torres",
-      "party": "Democrat",
-      "state": "CA",
-      "office": "us-house",
-      "district": "34",
-      "incumbent": false,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H6CA34286/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
       "id": "fec-H6CA34302",
       "fecId": "H6CA34302",
       "name": "Arthur Dixon",
@@ -4036,102 +2948,6 @@
       "syncedFrom": "fec-api"
     },
     {
-      "id": "fec-H6CA34294",
-      "fecId": "H6CA34294",
-      "name": "Rob Lucero",
-      "party": "Democrat",
-      "state": "CA",
-      "office": "us-house",
-      "district": "34",
-      "incumbent": false,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H6CA34294/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H0CA35146",
-      "fecId": "H0CA35146",
-      "name": "Mike Cargile",
-      "party": "Republican",
-      "state": "CA",
-      "office": "us-house",
-      "district": "35",
-      "incumbent": false,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H0CA35146/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H4CA35031",
-      "fecId": "H4CA35031",
-      "name": "Norma Torres",
-      "party": "Democrat",
-      "state": "CA",
-      "office": "us-house",
-      "district": "35",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H4CA35031/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
       "id": "fec-H4CA36161",
       "fecId": "H4CA36161",
       "name": "Claire Ragge Anderson",
@@ -4190,38 +3006,6 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/H6CA36208/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H2CA00146",
-      "fecId": "H2CA00146",
-      "name": "Leah Melissa Toomim",
-      "party": "Republican",
-      "state": "CA",
-      "office": "us-house",
-      "district": "36",
-      "incumbent": false,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H2CA00146/"
         }
       ],
       "funding": null,
@@ -4292,38 +3076,6 @@
       "syncedFrom": "fec-api"
     },
     {
-      "id": "fec-H4CA33119",
-      "fecId": "H4CA33119",
-      "name": "Ted Lieu",
-      "party": "Democrat",
-      "state": "CA",
-      "office": "us-house",
-      "district": "36",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H4CA33119/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
       "id": "fec-H6CA37339",
       "fecId": "H6CA37339",
       "name": "Samantha Mota",
@@ -4356,38 +3108,6 @@
       "syncedFrom": "fec-api"
     },
     {
-      "id": "fec-H2CA37304",
-      "fecId": "H2CA37304",
-      "name": "Sydney Kamlager-Dove",
-      "party": "Democrat",
-      "state": "CA",
-      "office": "us-house",
-      "district": "37",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H2CA37304/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
       "id": "fec-H6CA37321",
       "fecId": "H6CA37321",
       "name": "Todd Lombardo",
@@ -4414,38 +3134,6 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/H6CA37321/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H6CA38139",
-      "fecId": "H6CA38139",
-      "name": "Hilda Solis",
-      "party": "Democrat",
-      "state": "CA",
-      "office": "us-house",
-      "district": "38",
-      "incumbent": false,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H6CA38139/"
         }
       ],
       "funding": null,
@@ -4516,38 +3204,6 @@
       "syncedFrom": "fec-api"
     },
     {
-      "id": "fec-H2CA43245",
-      "fecId": "H2CA43245",
-      "name": "Mark Takano",
-      "party": "Democrat",
-      "state": "CA",
-      "office": "us-house",
-      "district": "39",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H2CA43245/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
       "id": "fec-H6CA39145",
       "fecId": "H6CA39145",
       "name": "Steve Manos",
@@ -4574,70 +3230,6 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/H6CA39145/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H6CA04222",
-      "fecId": "H6CA04222",
-      "name": "Eric Jones",
-      "party": "Democrat",
-      "state": "CA",
-      "office": "us-house",
-      "district": "4",
-      "incumbent": false,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H6CA04222/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H6CA04198",
-      "fecId": "H6CA04198",
-      "name": "Laurie John Mackenzie",
-      "party": "Republican",
-      "state": "CA",
-      "office": "us-house",
-      "district": "4",
-      "incumbent": false,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H6CA04198/"
         }
       ],
       "funding": null,
@@ -4932,38 +3524,6 @@
       "syncedFrom": "fec-api"
     },
     {
-      "id": "fec-H2CA37023",
-      "fecId": "H2CA37023",
-      "name": "Ken Calvert",
-      "party": "Republican",
-      "state": "CA",
-      "office": "us-house",
-      "district": "40",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H2CA37023/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
       "id": "fec-H6CA40382",
       "fecId": "H6CA40382",
       "name": "Lisa D Ramirez",
@@ -5252,38 +3812,6 @@
       "syncedFrom": "fec-api"
     },
     {
-      "id": "fec-H2CA39078",
-      "fecId": "H2CA39078",
-      "name": "Linda Sanchez",
-      "party": "Democrat",
-      "state": "CA",
-      "office": "us-house",
-      "district": "41",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H2CA39078/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
       "id": "fec-H2CA38260",
       "fecId": "H2CA38260",
       "name": "Mitchell Clemmons",
@@ -5412,38 +3940,6 @@
       "syncedFrom": "fec-api"
     },
     {
-      "id": "fec-H0CA48172",
-      "fecId": "H0CA48172",
-      "name": "Brian J Burley",
-      "party": "Republican",
-      "state": "CA",
-      "office": "us-house",
-      "district": "42",
-      "incumbent": false,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H0CA48172/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
       "id": "fec-H6CA42198",
       "fecId": "H6CA42198",
       "name": "Larisa Vermeulen",
@@ -5508,38 +4004,6 @@
       "syncedFrom": "fec-api"
     },
     {
-      "id": "fec-H2CA47188",
-      "fecId": "H2CA47188",
-      "name": "Robert Garcia",
-      "party": "Democrat",
-      "state": "CA",
-      "office": "us-house",
-      "district": "42",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H2CA47188/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
       "id": "fec-H6CA43188",
       "fecId": "H6CA43188",
       "name": "Cristian Morales",
@@ -5566,38 +4030,6 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/H6CA43188/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H4CA23011",
-      "fecId": "H4CA23011",
-      "name": "Maxine Waters",
-      "party": "Democrat",
-      "state": "CA",
-      "office": "us-house",
-      "district": "43",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H4CA23011/"
         }
       ],
       "funding": null,
@@ -5662,38 +4094,6 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/H6CA44210/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H6CA44103",
-      "fecId": "H6CA44103",
-      "name": "Nanette Barragan",
-      "party": "Democrat",
-      "state": "CA",
-      "office": "us-house",
-      "district": "44",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H6CA44103/"
         }
       ],
       "funding": null,
@@ -5790,38 +4190,6 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/H6CA45191/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H4CA45170",
-      "fecId": "H4CA45170",
-      "name": "Derek Tran",
-      "party": "Democrat",
-      "state": "CA",
-      "office": "us-house",
-      "district": "45",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H4CA45170/"
         }
       ],
       "funding": null,
@@ -5956,38 +4324,6 @@
       "syncedFrom": "fec-api"
     },
     {
-      "id": "fec-H6CA46116",
-      "fecId": "H6CA46116",
-      "name": "Lou Correa",
-      "party": "Democrat",
-      "state": "CA",
-      "office": "us-house",
-      "district": "46",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H6CA46116/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
       "id": "fec-H6CA47122",
       "fecId": "H6CA47122",
       "name": "Bill Brough",
@@ -6046,38 +4382,6 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/H6CA47130/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H4CA47085",
-      "fecId": "H4CA47085",
-      "name": "Dave Min",
-      "party": "Democrat",
-      "state": "CA",
-      "office": "us-house",
-      "district": "47",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H4CA47085/"
         }
       ],
       "funding": null,
@@ -6564,38 +4868,6 @@
       "syncedFrom": "fec-api"
     },
     {
-      "id": "fec-H6CA48310",
-      "fecId": "H6CA48310",
-      "name": "Marni Von Wilpert",
-      "party": "Democrat",
-      "state": "CA",
-      "office": "us-house",
-      "district": "48",
-      "incumbent": false,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H6CA48310/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
       "id": "fec-H6CA48286",
       "fecId": "H6CA48286",
       "name": "Suzanne Marie Till",
@@ -6660,38 +4932,6 @@
       "syncedFrom": "fec-api"
     },
     {
-      "id": "fec-H8CA49058",
-      "fecId": "H8CA49058",
-      "name": "Mike Levin",
-      "party": "Democrat",
-      "state": "CA",
-      "office": "us-house",
-      "district": "49",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H8CA49058/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
       "id": "fec-H6CA49151",
       "fecId": "H6CA49151",
       "name": "Star L Parker",
@@ -6750,38 +4990,6 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/H6CA05385/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H2CA00096",
-      "fecId": "H2CA00096",
-      "name": "Michael James Barkley",
-      "party": "Democrat",
-      "state": "CA",
-      "office": "us-house",
-      "district": "5",
-      "incumbent": false,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H2CA00096/"
         }
       ],
       "funding": null,
@@ -6916,70 +5124,6 @@
       "syncedFrom": "fec-api"
     },
     {
-      "id": "fec-H0CA52091",
-      "fecId": "H0CA52091",
-      "name": "Jerlilia Ryans",
-      "party": "Democrat",
-      "state": "CA",
-      "office": "us-house",
-      "district": "50",
-      "incumbent": false,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H0CA52091/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H2CA52089",
-      "fecId": "H2CA52089",
-      "name": "Scott Peters",
-      "party": "Democrat",
-      "state": "CA",
-      "office": "us-house",
-      "district": "50",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H2CA52089/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
       "id": "fec-H2CA50190",
       "fecId": "H2CA50190",
       "name": "Timothy Daniel Dr. M.D. Bilash",
@@ -7006,38 +5150,6 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/H2CA50190/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H8CA49074",
-      "fecId": "H8CA49074",
-      "name": "Sara Jacobs",
-      "party": "Democrat",
-      "state": "CA",
-      "office": "us-house",
-      "district": "51",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H8CA49074/"
         }
       ],
       "funding": null,
@@ -7102,38 +5214,6 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/H6CA52163/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H2CA50026",
-      "fecId": "H2CA50026",
-      "name": "Juan C. Vargas",
-      "party": "Democrat",
-      "state": "CA",
-      "office": "us-house",
-      "district": "52",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H2CA50026/"
         }
       ],
       "funding": null,
@@ -7268,38 +5348,6 @@
       "syncedFrom": "fec-api"
     },
     {
-      "id": "fec-H6CA03158",
-      "fecId": "H6CA03158",
-      "name": "Richard Pan",
-      "party": "Democrat",
-      "state": "CA",
-      "office": "us-house",
-      "district": "6",
-      "incumbent": false,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H6CA03158/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
       "id": "fec-H6CA06284",
       "fecId": "H6CA06284",
       "name": "Thien Ho",
@@ -7364,38 +5412,6 @@
       "syncedFrom": "fec-api"
     },
     {
-      "id": "fec-H6CA05195",
-      "fecId": "H6CA05195",
-      "name": "Doris Matsui",
-      "party": "Democrat",
-      "state": "CA",
-      "office": "us-house",
-      "district": "7",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H6CA05195/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
       "id": "fec-H6CA07142",
       "fecId": "H6CA07142",
       "name": "Erica Lee",
@@ -7422,38 +5438,6 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/H6CA07142/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H6CA07175",
-      "fecId": "H6CA07175",
-      "name": "Mai Vang",
-      "party": "Democrat",
-      "state": "CA",
-      "office": "us-house",
-      "district": "7",
-      "incumbent": false,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H6CA07175/"
         }
       ],
       "funding": null,
@@ -7550,38 +5534,6 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/H6CA08249/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H0CA10149",
-      "fecId": "H0CA10149",
-      "name": "John Garamendi",
-      "party": "Democrat",
-      "state": "CA",
-      "office": "us-house",
-      "district": "8",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H0CA10149/"
         }
       ],
       "funding": null,
@@ -7710,38 +5662,6 @@
         {
           "label": "FEC filing",
           "url": "https://www.fec.gov/data/candidate/H4CA09101/"
-        }
-      ],
-      "funding": null,
-      "syncedFrom": "fec-api"
-    },
-    {
-      "id": "fec-H8CA10126",
-      "fecId": "H8CA10126",
-      "name": "Josh Harder",
-      "party": "Democrat",
-      "state": "CA",
-      "office": "us-house",
-      "district": "9",
-      "incumbent": true,
-      "tier": "fec",
-      "ballotStatus": "filed",
-      "positions": {
-        "cost": null,
-        "health": null,
-        "housing": null,
-        "immigration": null,
-        "taxes": null,
-        "climate": null,
-        "education": null,
-        "safety": null,
-        "repro": null,
-        "democracy": null
-      },
-      "sources": [
-        {
-          "label": "FEC filing",
-          "url": "https://www.fec.gov/data/candidate/H8CA10126/"
         }
       ],
       "funding": null,
